@@ -1,0 +1,34 @@
+.saved-jobs {
+  min-height: 100vh;
+  background-color: var(--color-background);
+}
+
+.saved-jobs-main {
+  padding: var(--space-2xl) 0;
+}
+
+.saved-jobs-header {
+  margin-bottom: var(--space-xl);
+}
+
+.saved-jobs-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.saved-jobs-subtitle {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 768px) {
+  .saved-jobs-main {
+    padding: var(--space-lg) 0;
+  }
+  
+  .saved-jobs-title {
+    font-size: 1.5rem;
+  }
+}
